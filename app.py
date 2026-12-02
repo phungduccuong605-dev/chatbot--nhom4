@@ -14,18 +14,20 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
+TEN_CONG_TY = "Vietnamairline"
+TEN_BOT = "Vnbot"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Xin chào quý khách! Mình là trợ lý AI của Vietnam Airlines. "
+    "Mình có thể hỗ trợ giải đáp thông tin về đặt vé, đổi/hoàn vé, hành lý, "
+    "thủ tục check-in, chuyến bay gián đoạn và hội viên Bông Sen Vàng (Lotusmiles)."
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+   "Hành lý xách tay được mang bao nhiêu kg?",
+    "Check-in online trước giờ bay bao lâu?",
+    "Vé phổ thông có được đổi ngày bay không?",
 ]
-GOI_Y_O_NHAP = "Nhắn tin"
+GOI_Y_O_NHAP = "Nhập câu hỏi của quý khách..."
 HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+MAU_CHU_DAO = "#006980"  # màu xanh ngọc đặc trưng của Vietnam Airlines
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
