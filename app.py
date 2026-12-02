@@ -18,8 +18,7 @@ TEN_CONG_TY = "Vietnamairline"
 TEN_BOT = "Vnbot"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
 LOI_CHAO = "Xin chào quý khách! Mình là trợ lý AI của Vietnam Airlines. "
-    "Mình có thể hỗ trợ giải đáp thông tin về đặt vé, đổi/hoàn vé, hành lý, "
-    "thủ tục check-in, chuyến bay gián đoạn và hội viên Bông Sen Vàng (Lotusmiles)."
+  
 CAU_HOI_GOI_Y = [
    "Hành lý xách tay được mang bao nhiêu kg?",
     "Check-in online trước giờ bay bao lâu?",
