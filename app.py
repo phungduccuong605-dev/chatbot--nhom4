@@ -31,7 +31,7 @@ MAU_NOEL_VANG = "#d4a017"
 LOGO = "logo.png"  # Nếu không có file logo.png, hệ thống tự dùng Logo Bông Súng SVG mặc định
 # =====================================================================================
 
-MODEL_MAC_DINH = "gemini-4-hydrogen"
+MODEL_MAC_DINH = "gemini-3.5-flash-lite"
 SO_TIN_TOI_DA = 40
 GIO_VN = timezone(timedelta(hours=7))
 THU_MUC = Path(__file__).parent
