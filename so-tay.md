@@ -39,10 +39,10 @@ Hành trình đến/từ hoặc trong Hoa Kỳ: Có thể hủy và hoàn toàn 
 Ví dụ vé phổ thông nội địa xuất từ 05/05/2025: 1 kiện xách tay và 1 phụ kiện, tổng không quá 10 kg; chuyến ATR72: 7 kg. Hạng siêu tiết kiệm không mặc định có ký gửi miễn cước. Khách cần đối chiếu vé thực tế và ngày xuất vé. `[S4, S5]`
 Tiêu chuẩn ký gửi tham chiếu cho vé có quyền lợi hành lý, chuyến do Vietnam Airlines khai thác: tổng ba kích thước mỗi kiện không quá 158 cm. `[S6]`
 Hành trình	Thương gia	Phổ thông đặc biệt	Phổ thông
-Nội địa Việt Nam	$1 \times 32\text{ kg}$	$1 \times 32\text{ kg}$	$1 \times 23\text{ kg}$
-Giữa các nước Đông Nam Á	$1 \times 32\text{ kg}$	$1 \times 23\text{ kg}$	$1 \times 23\text{ kg}$
-Việt Nam – Hong Kong/Trung Quốc/Đài Loan/Hàn Quốc	$2 \times 32\text{ kg}$	$2 \times 23\text{ kg}$	$1 \times 23\text{ kg}$
-Đi/đến châu Âu (trừ Nga), Úc (trừ hành trình Nhật-Úc)	$2 \times 32\text{ kg}$	$2 \times 23\text{ kg}$	$1 \times 23\text{ kg}$
+Nội địa Việt Nam  $1 \times 32\text{ kg}$  $1 \times 32\text{ kg}$  $1 \times 23\text{ kg}$
+Giữa các nước Đông Nam Á  $1 \times 32\text{ kg}$  $1 \times 23\text{ kg}$  $1 \times 23\text{ kg}$
+Việt Nam - Hong Kong/Trung Quốc/Đài Loan/Hàn Quốc  $2 \times 32\text{ kg}$  $2 \times 23\text{ kg}$  $1 \times 23\text{ kg}$
+Đi/đến châu Âu (trừ Nga), Úc (trừ hành trình Nhật-Úc)  $2 \times 32\text{ kg}$  $2 \times 23\text{ kg}$  $1 \times 23\text{ kg}$
 Nhật Bản, Nga, châu Mỹ và hành trình nối chuyến có quy tắc riêng. Dùng bảng tra cứu chính thức và thông tin trên vé; không suy rộng bảng trên. Quyền lợi hành lý hội viên: Mục 8.2.
 4.2. Mua thêm và hành lý đặc biệt
 Khách có thể mua hành lý trả trước qua website/app hoặc mua tại sân bay. Cước phụ thuộc đường bay, trọng lượng, kích thước và thời điểm mua. Dụng cụ thể thao, nhạc cụ, động vật, đồ cồng kềnh cần tra điều kiện riêng; không cam kết nhận vận chuyển. Đối với pin, sạc dự phòng, chất lỏng và hàng nguy hiểm, hướng dẫn trang hành lý hạn chế vận chuyển; chuyển nhân viên nếu thiếu thông tin kỹ thuật. `[S3, S7]`
