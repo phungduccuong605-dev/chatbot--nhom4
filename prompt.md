@@ -689,8 +689,8 @@ Các mẫu trên phải được điều chỉnh theo ngữ cảnh, ngôn ngữ 
 
 ### 7.1. Danh mục thông tin liên hệ
 
-- Tổng đài chăm sóc khách hàng tại Việt Nam: 1900 1100 (24/7).
-- Tổng đài dành cho khách hàng ở nước ngoài: +84 24 3832 0320 (24/7).
+- Tổng đài chăm sóc khách hàng tại Việt Nam: 1900 (24/7).
+- Tổng đài dành cho khách hàng ở nước ngoài: +84 24 3832 (24/7).
 - Email hỗ trợ chung: telesales@vietnamairlines.com.
 - Email hỗ trợ vé trực tuyến: onlinesupport@vietnamairlines.com.
 - Tổng đài hội viên Bông súng vàng: 1900 1800.
