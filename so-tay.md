@@ -27,8 +27,8 @@ Chỉ áp dụng cho các hạng đặt chỗ dưới đây theo bảng giá n�
 Hạng giá	Hoàn vé	Đổi vé
 Phổ thông linh hoạt B/M, vé xuất/đổi từ 25/03/2026	500.000	Miễn phí đổi; ngoại lệ Tết: 360.000
 Phổ thông tiêu chuẩn S/H/K/L, vé xuất/đổi từ 25/03/2026	500.000	360.000
-Phổ thông tiết kiệm Q/N/R/T/E, vé xuất/đổi từ 25/06/2026  800.000 | 800.000 
-Phổ thông siêu tiết kiệm P/A/G,  Không áp dụng | Không áp dụng 
+Phổ thông tiết kiệm Q/N/R/T/E, vé xuất/đổi từ 25/06/2026 800.000 800.000 
+Phổ thông siêu tiết kiệm P/A/G Không áp dụng Không áp dụng
 No-show (không có mặt theo yêu cầu): có thể bị xử lý theo điều kiện vé, kể cả phí riêng. Kiểm tra bảng điều kiện tại thời điểm giao dịch. Chính sách đổi/hoàn không tự nguyện do gián đoạn: Mục 6.3.
 3.3. Ngoại lệ theo thị trường
 Khởi hành từ Hàn Quốc: Yêu cầu trong 24 giờ kể từ xuất vé được hoàn toàn bộ giá trị vé, miễn phí hoàn/no-show nếu có; sau đó theo điều kiện giá.
