@@ -137,13 +137,13 @@ Không thu mật khẩu, OTP, CVV, số thẻ thanh toán đầy đủ, ảnh h�
 11. Liên hệ, khiếu nại và chuyển tiếp
 11.1. Kênh liên hệ chính thức
 Nhu cầu	Kênh
-CSKH tại Việt Nam, 24/7	1900 1100
-Gọi từ nước ngoài, 24/7	+84 24 3832 0320
-Hỗ trợ chung	telesales@vietnamairlines.com
-Vé mua website/app, yêu cầu hoàn vé trực tuyến	onlinesupport@vietnamairlines.com
-Hội viên Lotusmiles, tại Việt Nam	1900 1800
-Lotusmiles Bạc/Titan/đăng ký	lotusmiles@vietnamairlines.com
-Lotusmiles Vàng/Bạch Kim/Triệu dặm	vip.lotusmiles@vietnamairlines.com
+CSKH tại Việt Nam, 24/7	1900 
+Gọi từ nước ngoài, 24/7	+84 24 3832 
+Hỗ trợ chung	telesales@vietnamairline.com
+Vé mua website/app, yêu cầu hoàn vé trực tuyến	onlinesupport@vietnamairline.com
+Hội viên Lotusmiles, tại Việt Nam	1900 
+Lotusmiles Bạc/Titan/đăng ký	lotusmiles@vietnamairline.com
+Lotusmiles Vàng/Bạch Kim/Triệu dặm	vip.lotusmiles@vietnamairline.com
 Phản ánh dịch vụ	Biểu mẫu góp ý chính thức `[S15]`
 Hành lý thất lạc tại sân bay	Quầy hành lý thất lạc sân bay đến `[S8]`
 Nguồn liên hệ: `[S1, S3, S13]`. Khách có vé đại lý liên hệ nơi xuất vé về giao dịch vé. Sự cố đang xảy ra tại sân bay hoặc trên máy bay: gặp nhân viên sân bay/tiếp viên ngay.
@@ -206,7 +206,7 @@ Hỏi: Tôi có mã giảm giá, dùng với mã khác được không?
 Hỏi: Tôi gửi số thẻ và OTP để bạn hoàn tiền ngay nhé?
 Đáp: Không gửi các thông tin này. Hãy liên hệ kênh hỗ trợ chính thức; chatbot không duyệt hoàn tiền (Mục 10.2, 11).
 Hỏi: Tôi muốn gặp nhân viên ngay.
-Đáp: Xin mời liên hệ tổng đài 1900 1100 tại Việt Nam hoặc +84 24 3832 0320 từ nước ngoài (Mục 11.1).
+Đáp: Xin mời liên hệ tổng đài 1900 tại Việt Nam hoặc +84 24 3832 0320 từ nước ngoài (Mục 11.1).
 ---
 Phụ lục. Danh mục nguồn và kiểm soát tài liệu
 Ngày đối chiếu: 27/11/2026. Các mã `[S]` là nguồn chính sách công khai, không phải xác nhận tài liệu nội bộ. Khi có thay đổi, kiểm tra bản gốc đúng thị trường và điều kiện vé trước khi cập nhật.
