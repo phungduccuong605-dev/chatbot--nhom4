@@ -13,10 +13,10 @@ import streamlit.components.v1 as components
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "Vietnam Airlines"
-TEN_BOT = "Vnbot 🎄"
+TEN_CONG_TY = "Vietnam2lines"
+TEN_BOT = "VNA"
 TRANG_THAI = "Trợ lý AI · Giáng sinh an lành ❄️"
-LOI_CHAO = "Xin chào quý khách! Chúc quý khách một mùa Giáng sinh an lành. Mình là trợ lý AI của Vietnam Airlines, mình có thể hỗ trợ gì cho hành trình của bạn hôm nay?"
+LOI_CHAO = "Xin chào quý khách! Chúc quý khách một mùa Giáng sinh an lành. Mình là trợ lý AI của Vietnam2lines, mình có thể hỗ trợ gì cho hành trình của bạn hôm nay?"
   
 CAU_HOI_GOI_Y = [
     "Hành lý xách tay được mang bao nhiêu kg?",
